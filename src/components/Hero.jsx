@@ -9,8 +9,11 @@ const Hero = () => {
       <div className="hero-text">
         <h1>Hello, I am Ramsha </h1>
         <p>
-          I'm a first-year PhD student at the University of New Mexico working in the guidance of Dr Afsah Anwar. I aim to bring creativity into my research and currently am curious about security, privacy and other things in between. 
-        </p>
+          I'm a PhD student in Computer Science at the University of New Mexico, working on usable security and privacy. 
+          I'm passionate about technology that serves the people who use it, and about making sure their privacy is protected rather than added as an afterthought.
+          I currently lead research on mobile health privacy at the{" "}
+          <a href="https://beyondefense.org/" target="_blank" rel="noopener noreferrer"><u>BeyondDefense Lab</u></a>, studying how people use everyday healthcare apps and how well those apps protect them.
+          </p>
         {/* <div className="social_icons">
             <a
               href="https://github.com/rrmsha"

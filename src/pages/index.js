@@ -1,9 +1,10 @@
 // pages/index.js
 
 import Hero from '@/components/Hero';
-import About from '@/components/About';
 import Skills from '@/components/Skills';
 import Experience from '@/components/Experience';
+import Research from '@/components/Research';
+import Achievements from '@/components/Achievements';
 import Contact from '@/components/Contact';
 
 import Head from 'next/head';
@@ -19,8 +20,9 @@ const Home = () => {
       </Head>
       <div>
         <Hero />
-        <About />
+        <Research />
         <Experience />
+        <Achievements />
         <Skills />
         <Contact />
       </div>

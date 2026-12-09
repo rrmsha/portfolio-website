@@ -53,28 +53,23 @@ import userData from "@/constants/data";
 // };
 
 const Experience = () => {
-    return (
-        <div className="experience-container">
-        <h2>Development Experience</h2>
-          {userData.experience.map((exp, idx) => (
-            <div key={idx}>
-              <div className="experience-card">
-                <div className="content">
-                  <h3>{exp.title}</h3>
-                  <a href={exp.companyLink} target="_blank" rel="noopener noreferrer">
-                    {exp.company}
-                  </a>
-                  <div className="year">{exp.year}</div>
-                  <p>{exp.desc}</p>
-                  <br />
-                </div>
-              </div>
-              {/* Divider, except for the last card */}
-              {idx !== userData.experience.length - 1 && <div className="divider"></div>}
-            </div>
-          ))}
-        </div>
-    );
-  };
+  return (
+    <div className="experience-container">
+      <h2>Development Experience</h2>
+      <div className="research-grid">
+        {userData.experience.map((exp, idx) => (
+          <div key={idx} className="research-card">
+            <h4>{exp.title}</h4>
+            <a href={exp.companyLink} target="_blank" rel="noopener noreferrer">
+              {exp.company}
+            </a>
+            <div className="year">{exp.year}</div>
+            <p>{exp.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
 
-  export default Experience;
+export default Experience;
